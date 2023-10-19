@@ -7,3 +7,13 @@
 |  Logs Out |   |
 | Add/Delete Items  |  |
 | Stores User profile photo|  |
+
+
+| Class:Item |   |
+| ------------- | ------------- |
+| Responsibilites | Collaborators |
+|  Stores Item details | Tag |
+|   Has a tag          | User     |
+|                      |Customlist|
+|                      |Photgraphs|
+
