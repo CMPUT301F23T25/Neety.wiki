@@ -16,4 +16,5 @@
 |   Has a tag          | User     |
 |                      |Customlist|
 |                      |Photgraphs|
+||Scan|                 
 
