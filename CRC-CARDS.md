@@ -29,4 +29,11 @@
 
 
 
+| Class:TaggingItems |   |
+| ------------- | ------------- |
+| Responsibilites | Collaborators |
+|  Helps in tagging the items | tags  |
+|Sorting and filtering the items|Items|
+
+
 
