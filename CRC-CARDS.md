@@ -18,3 +18,15 @@
 |                      |Photgraphs|
 ||Scan|                 
 
+
+
+| Class:Tags |   |
+| ------------- | ------------- |
+| Responsibilites | Collaborators |
+|  Helps in sorting items | Database  |
+||Items|
+
+
+
+
+
