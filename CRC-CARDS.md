@@ -1,7 +1,7 @@
 
 | Class:User |   |
 | ------------- | ------------- |
-| Responsibilites | Collaborators |
+| Responsibilities | Collaborators |
 |  Stores user information password and ID | Item  |
 |  Logs IN |   |
 |  Logs Out |   |
@@ -9,9 +9,9 @@
 | Stores User profile photo|  |
 
 
-| Class:Item |   |
+| Class:Items |   |
 | ------------- | ------------- |
-| Responsibilites | Collaborators |
+| Responsibilities | Collaborators |
 |  Stores Item details | Tag |
 |   Has a tag          | User     |
 |                      |Customlist|
@@ -22,7 +22,7 @@
 
 | Class:Tags |   |
 | ------------- | ------------- |
-| Responsibilites | Collaborators |
+| Responsibilities | Collaborators |
 |  Helps in sorting items | Database  |
 ||Items|
 
@@ -31,9 +31,15 @@
 
 | Class:TaggingItems |   |
 | ------------- | ------------- |
-| Responsibilites | Collaborators |
+| Responsibilities | Collaborators |
 |  Helps in tagging the items | tags  |
 |Sorting and filtering the items|Items|
 
+| Class:Photograph|   |
+| ------------- | ------------- |
+| Responsibilities | Collaborators |
+| Take photos using the camera  | Items  |
+| Attach them to an item|Tags|
+|Taking user's profile photo | User|
 
 
