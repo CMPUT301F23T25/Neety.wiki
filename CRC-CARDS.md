@@ -1,5 +1,5 @@
 
-| Class : User  |
+| Class | User  |
 | ------------- | ------------- |
 |  Stores user information password and ID | Item  |
 |  Logs IN |   |
