@@ -52,3 +52,10 @@
 |Retrieve associated product information | Tags|
 
 
+| Class:Customlist|   |
+| ------------- | ------------- |
+| Responsibilities | Collaborators |
+| Display a list of items | Items  |
+| Calculate the total estimated value of displayed items|Database|
+| Select,Add and delete Items from the list| Tags|
+
