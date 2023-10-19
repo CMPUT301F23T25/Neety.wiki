@@ -43,3 +43,12 @@
 |Taking user's profile photo | User|
 
 
+
+| Class:Scanner|   |
+| ------------- | ------------- |
+| Responsibilities | Collaborators |
+| Extract serial numbers from images taken by the camera | Photograph  |
+| Identify product barcodes from images|Items|
+|Retrieve associated product information | Tags|
+
+
