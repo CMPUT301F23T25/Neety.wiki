@@ -1,6 +1,7 @@
 
-| Class | User  |
+| Class:User |   |
 | ------------- | ------------- |
+| Responsibilites | Collaborators |
 |  Stores user information password and ID | Item  |
 |  Logs IN |   |
 |  Logs Out |   |
