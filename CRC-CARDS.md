@@ -1,7 +1,8 @@
 
-| Class  | User  |
+| Class : User  |
 | ------------- | ------------- |
-|   |   |
+|  Responsibilities | Collaborators |
+|-----------------------------------|
 |   |   |
 |   |   |
 |   |   |
