@@ -1,4 +1,4 @@
-These are the Story Board we created using figma.
+These are the Story Board we created using figma.\n
 ![1  Initialization Screen](https://github.com/CMPUT301F23T25/Neety/assets/147007856/7ad7f9df-074d-4ca4-8a43-5e5c04a54a71)
 ![2  Home Screen](https://github.com/CMPUT301F23T25/Neety/assets/147007856/8913dda7-e8ff-4ef5-a289-e31e9eaf73ad)
 ![3  Profile Screen](https://github.com/CMPUT301F23T25/Neety/assets/147007856/bd1219fd-5c02-4bf3-84c6-f6d6adf389ed)
