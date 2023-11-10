@@ -11,5 +11,5 @@
 ## Here are the Storyboard we got at Milestone 1.
 ![mockup_1](https://github.com/CMPUT301F23T25/Neety/assets/113115900/84f1e485-ac76-4cb4-b0cf-c9f77b7bd53f)
 ![mockup_2](https://github.com/CMPUT301F23T25/Neety/assets/113115900/0a6f59e0-8041-4e12-95a0-44323555d254)
-![mockup_3](https://github.com/CMPUT301F23T25/Neety/assets/113115900/bfd43d02-3f11-446c-96a1-bc61b93c5164)
+![mockup_3](https://github.com/CMPUT301F23T25/Neety/assets/113115900/13b01265-b4a5-4e98-a581-4f4aefc010fb)
 ![storyboard](https://github.com/CMPUT301F23T25/Neety/assets/113115900/d6777f84-91b7-4e30-9114-b320d046bade)
