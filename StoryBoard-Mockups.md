@@ -1,4 +1,4 @@
-These are the Story Board we created using figma.\n
+These are the Goal Story Board we created using figma.
 ![1  Initialization Screen](https://github.com/CMPUT301F23T25/Neety/assets/147007856/7ad7f9df-074d-4ca4-8a43-5e5c04a54a71)
 ![2  Home Screen](https://github.com/CMPUT301F23T25/Neety/assets/147007856/8913dda7-e8ff-4ef5-a289-e31e9eaf73ad)
 ![3  Profile Screen](https://github.com/CMPUT301F23T25/Neety/assets/147007856/bd1219fd-5c02-4bf3-84c6-f6d6adf389ed)
@@ -7,3 +7,9 @@ These are the Story Board we created using figma.\n
 ![Storyboard](https://github.com/CMPUT301F23T25/Neety/assets/147007856/0df6851b-4983-4eff-b6e9-72db869b9d9d)
 
 ![Untitled](https://github.com/CMPUT301F23T25/Neety/assets/147007856/01de57d9-b787-45b5-ab58-9322e3415dd9)
+
+Here are the Storyboard we got at Milestone 1.
+![mockup_1](https://github.com/CMPUT301F23T25/Neety/assets/113115900/84f1e485-ac76-4cb4-b0cf-c9f77b7bd53f)
+![mockup_2](https://github.com/CMPUT301F23T25/Neety/assets/113115900/0a6f59e0-8041-4e12-95a0-44323555d254)
+![mockup_3](https://github.com/CMPUT301F23T25/Neety/assets/113115900/bfd43d02-3f11-446c-96a1-bc61b93c5164)
+![storyboard](https://github.com/CMPUT301F23T25/Neety/assets/113115900/d6777f84-91b7-4e30-9114-b320d046bade)
