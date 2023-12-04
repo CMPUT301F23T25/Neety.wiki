@@ -19,16 +19,6 @@
 ||Scan|                 
 
 
-
-| Class:Tags |   |
-| ------------- | ------------- |
-| Responsibilities | Collaborators |
-|  Helps in sorting items | Database  |
-||Items|
-
-
-
-
 | Class:TaggingItems |   |
 | ------------- | ------------- |
 | Responsibilities | Collaborators |
