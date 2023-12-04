@@ -1,73 +1,73 @@
-# *** _**Meeting 1 **_**
-# *** _**October 3th **_**
-# *** _**1 Hour**_**
+Meeting 1 
+October 3th 
+1 Hour
 
-# *** _**Meeting 2**_**
-# *** _**October 5th **_**
-# *** _**3 Hours**_**
+Meeting 2
+October 5th
+3 Hours
 
-# *** _**Meeting 3 **_**
-# *** _**October 10th **_**
-# *** _**2 Hours**_**
+Meeting 3 
+October 10th 
+2 Hours
 
-# *** _**Meeting 4 **_**
-# *** _**October 17th**_**
-# *** _**3 hours**_**
+*Meeting 4 
+October 17th
+3 hours
 
-# *** _**Meeting 5**_**
-# *** _**October 19th**_**
-# *** _**3 Hours**_**
+Meeting 5
+October 19th
+3 Hours
 
-# *** _**Meeting 6**_**
-# *** _**October 20th**_**
-# *** _**2 Hours**_**
+Meeting 6
+October 20th
+2 Hours
 
-# *** _**Meeting 7**_**
-# *** _**October 24th**_**
-# *** _**2 Hours**_**
+Meeting 7
+October 24th
+2 Hours
 
-# *** _**Meeting 8**_**
-# *** _**October 31st**_**
-# *** _**3 Hours**_**
+Meeting 8
+October 31st
+3 Hours
 
-# *** _**Meeting 9**_**
-# *** _**November 7th**_**
-# *** _**3 Hours**_**
+Meeting 9
+November 7th
+3 Hours
 
-# *** _**Meeting 10**_**
-# *** _**November 9th**_**
-# *** _**3 Hours**_**
+Meeting 10
+November 9th
+3 Hours
 
-# *** _**Meeting 11 **_**
-# *** _**November 10th**_**
-# *** _**2 Hours**_**
+Meeting 11
+November 10th
+2 Hours
 
-# *** _**Meeting 12**_**
-# *** _**November 17th**_**
-# *** _**2 Hours**_**
+Meeting 12
+November 17th
+2 Hours
 
-# *** _**Meeting 13 **_**
-# *** _**November 20th**_**
-# *** _**2 Hours**_**
+Meeting 13 
+November 20th
+2 Hours
 
-# *** _**Meeting 14 **_**
-# *** _**November 27th**_**
-# *** _**2 hours**_**
+Meeting 14 
+November 27th
+2 hours
 
-# *** _**Meeting 15**_**
-# *** _**November 30th**_**
-# *** _**3 Hours**_**
+Meeting 15
+November 30th
+3 Hours
 
-# *** _**Meeting 16 **_**
-# *** _**December 2nd**_**
-# *** _**3 hours**_**
+Meeting 16 
+December 2nd
+3 hours
 
-# *** _**Meeting 17 **_**
-# *** _**December 3rd**_**
-# *** _**3 Hours**_**
+Meeting 17 
+December 3rd
+3 Hours
 
-# *** _**Meeting 18**_**
-# *** _**December 4th**_**
-# *** _**2 Hours**_**
+Meeting 18
+December 4th
+2 Hours
 
 
