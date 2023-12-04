@@ -25,6 +25,11 @@ On Sort Button click on Main Screen, the user can sort items by fields
 #Filtering
 ![Screenshot_20231204_151702_Neety](https://github.com/CMPUT301F23T25/Neety/assets/113115900/7d195f88-61fa-450a-92d5-645816d9ee92)
 
+#Add tags
+![Screenshot_20231204_151858_Neety](https://github.com/CMPUT301F23T25/Neety/assets/113115900/18a8df52-56ef-4317-9ee6-484595234619)
+![Screenshot_20231204_151912_Neety](https://github.com/CMPUT301F23T25/Neety/assets/113115900/305ad117-55a1-4083-9084-b27e73e07f17)
+
+
 #Item details
 The user can view the item details on item click
 ![Screenshot_20231204_151738_Neety](https://github.com/CMPUT301F23T25/Neety/assets/113115900/064dfc4f-cc18-4757-9cdd-fa0ad43f9d3f)
@@ -38,4 +43,5 @@ Take picture
 Edit Item
 ![Screenshot_20231204_151838_Neety](https://github.com/CMPUT301F23T25/Neety/assets/113115900/9896ae41-335e-4ef3-b4c6-afdc4e03d1de)
 
-
+Delete Item
+![Screenshot_20231204_151843_Neety](https://github.com/CMPUT301F23T25/Neety/assets/113115900/112d7ca5-4c04-4ced-bd00-b052bbc69b6c)
