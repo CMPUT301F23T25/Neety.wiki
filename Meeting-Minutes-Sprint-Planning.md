@@ -1,7 +1,7 @@
 * Meeting 1 
-* October 3th 
-* 1 Hour
-* We planned on how everyone is going to play a crucial role in implementing our project successfully and divided the work according to the strengths and weaknesses.
+* > October 3th 
+> * 1 Hour
+> * We planned on how everyone is going to play a crucial role in implementing our project successfully and divided the work according to the strengths and weaknesses.
 
 * Meeting 2
 * October 5th
